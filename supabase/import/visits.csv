@@ -1,0 +1,6 @@
+patient_id,visit_date,doctor_name,hospital_name,reason,session_summary,notes,sensitive
+PML-1042,2025-07-12,Dr. Priya Shah,Northside Family Clinic,Wheezing and nighttime cough,Initial respiratory flare visit with rescue bronchodilator trial.,Given albuterol inhaler. Symptoms returned within three weeks.,false
+PML-1042,2025-09-08,Dr. Omar Lewis,CityCare Pulmonary Center,Follow-up for respiratory flare,Repeat respiratory flare; poor albuterol response noted.,Bronchodilator response remained poor. Steroid burst improved symptoms.,false
+PML-1042,2025-11-20,Dr. Lena Morris,Northside Family Clinic,Fatigue and elevated glucose,Metabolic follow-up after repeated elevated fasting glucose.,Fasting glucose elevated again; dietary counseling started.,false
+PML-1042,2026-01-14,Dr. Nisha Patel,MindWell Behavioral Health,Anxiety and sleep disruption,Sensitive behavioral health consultation; medication trial declined.,Behavioral health visit. SSRI discussed; patient chose therapy first.,true
+PML-1042,2026-03-18,Dr. Lena Morris,Northside Family Clinic,Primary care check,Primary care review showed improved breathing but worsening glucose trend.,Respiratory symptoms controlled. Glucose trend still rising.,false

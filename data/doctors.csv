@@ -1,0 +1,4 @@
+doctor_id,name,email,password,hospital,specialization
+DOC-1001,Dr. Asha Mehta,doctor1@gmail.com,doctor123,CityCare Medical Center,Internal medicine
+DOC-1002,Dr. Omar Lewis,doctor2@gmail.com,doctor123,CityCare Pulmonary Center,Pulmonology
+DOC-1003,Dr. Lena Morris,doctor3@gmail.com,doctor123,Northside Family Clinic,Family medicine

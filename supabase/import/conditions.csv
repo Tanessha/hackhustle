@@ -1,0 +1,13 @@
+patient_id,name,status,sensitive
+PML-1042,Asthma-like recurrent bronchospasm,active,false
+PML-1042,Prediabetes with rising fasting glucose,active,false
+PML-1042,Seasonal allergic rhinitis,stable,false
+PML-1042,Generalized anxiety symptoms,active,true
+PML-2088,Hypertension with intermittent headaches,active,false
+PML-2088,Borderline LDL elevation,active,false
+PML-2088,Seasonal allergic rhinitis,stable,false
+PML-2088,Work-related stress symptoms,active,true
+PML-3197,Type 2 diabetes with rising glucose,active,false
+PML-3197,Osteoarthritis knee pain,active,false
+PML-3197,Hypothyroidism,stable,false
+PML-3197,Depressive symptoms,active,true

@@ -1,0 +1,15 @@
+patient_id,name,purpose,outcome,dates,sensitive
+PML-1042,Albuterol,Rescue bronchodilator,ineffective,Jul 2025 - Sep 2025,false
+PML-1042,Albuterol,Repeat rescue trial,ineffective,Sep 2025 - Oct 2025,false
+PML-1042,Budesonide inhaler,Inflammation control,effective,Oct 2025 - present,false
+PML-1042,Metformin,Glucose control,partial,Dec 2025 - present,false
+PML-1042,Ibuprofen,Knee pain,stable,As needed,false
+PML-1042,Sertraline,Anxiety symptoms,ineffective,Trial declined after counseling,true
+PML-2088,Lisinopril,Blood pressure control,partial,Nov 2025 - present,false
+PML-2088,Amlodipine,Blood pressure control,ineffective,Aug 2025 - Sep 2025,false
+PML-2088,Amlodipine,Repeat pressure control trial,ineffective,Sep 2025 - Oct 2025,false
+PML-2088,Ibuprofen,Headache pain,stable,As needed,false
+PML-3197,Metformin,Glucose control,partial,Jul 2025 - present,false
+PML-3197,Ibuprofen,Knee pain,ineffective,Aug 2025 - Sep 2025,false
+PML-3197,Ibuprofen,Repeat pain trial,ineffective,Oct 2025 - Nov 2025,false
+PML-3197,Levothyroxine,Thyroid replacement,stable,2024 - present,false

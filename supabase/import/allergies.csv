@@ -1,0 +1,7 @@
+patient_id,name,reaction,severity,sensitive
+PML-1042,Penicillin,Rash and swelling,high,false
+PML-1042,Dust pollen mix,Rhinitis flare,moderate,false
+PML-2088,Sulfa drugs,Hives,high,false
+PML-2088,Latex,Skin irritation,moderate,false
+PML-3197,Codeine,Nausea and dizziness,moderate,false
+PML-3197,Shellfish,Swelling,high,false

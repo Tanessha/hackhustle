@@ -1,0 +1,11 @@
+.next
+.next-build
+.next-runtime
+node_modules
+.corepack
+.pnpm-store
+.env
+.env.local
+*.log
+tsconfig.tsbuildinfo
+.vscode

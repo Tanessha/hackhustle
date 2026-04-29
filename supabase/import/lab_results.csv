@@ -1,0 +1,13 @@
+patient_id,result_date,name,value,unit,normal_range,abnormal,sensitive
+PML-1042,2025-08-02,Fasting glucose,108,mg/dL,70-99,true,false
+PML-1042,2025-11-20,Fasting glucose,121,mg/dL,70-99,true,false
+PML-1042,2026-03-18,Fasting glucose,136,mg/dL,70-99,true,false
+PML-1042,2026-03-18,eGFR,62,mL/min,>60,false,false
+PML-2088,2025-08-02,LDL cholesterol,132,mg/dL,<100,true,false
+PML-2088,2025-11-20,LDL cholesterol,146,mg/dL,<100,true,false
+PML-2088,2026-03-18,LDL cholesterol,158,mg/dL,<100,true,false
+PML-2088,2026-03-18,eGFR,74,mL/min,>60,false,false
+PML-3197,2025-08-02,Fasting glucose,142,mg/dL,70-99,true,false
+PML-3197,2025-11-20,Fasting glucose,156,mg/dL,70-99,true,false
+PML-3197,2026-03-18,Fasting glucose,171,mg/dL,70-99,true,false
+PML-3197,2026-03-18,eGFR,58,mL/min,>60,true,false
