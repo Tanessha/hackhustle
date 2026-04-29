@@ -70,7 +70,7 @@ function DoctorCaseContent() {
   const [summary, setSummary] = useState("");
   const [risks, setRisks] = useState<RiskData>({ critical: [], treatmentFailures: [], stable: [] });
   const [notes, setNotes] = useState("");
-  const [scribeNotes, setScribeNotes] = useState("");
+
   const [diagnosisReview, setDiagnosisReview] = useState("");
   const [carePlan, setCarePlan] = useState("");
   const [prescriptionDraft, setPrescriptionDraft] = useState("");
@@ -80,8 +80,7 @@ function DoctorCaseContent() {
   const [loadingAnalysis, setLoadingAnalysis] = useState(false);
   const [loadingSave, setLoadingSave] = useState(false);
 
-  const [scribeSuggestions, setScribeSuggestions] = useState<any>(null);
-  const [loadingScribe, setLoadingScribe] = useState(false);
+
   const [vitalForm, setVitalForm] = useState({ systolic: "", diastolic: "", glucose: "" });
   const [savingVitals, setSavingVitals] = useState(false);
 
@@ -175,43 +174,9 @@ function DoctorCaseContent() {
     setLoadingAnalysis(false);
   }
 
-  async function runScribe() {
-    if (!scribeNotes || !data) return;
-    setLoadingScribe(true);
-    try {
-      const res = await fetch("/api/ai/scribe", {
-        method: "POST",
-        body: JSON.stringify({ notes: scribeNotes, currentRecord: data.patient.medicalRecord })
-      });
-      setScribeSuggestions(await res.json());
-    } finally {
-      setLoadingScribe(false);
-    }
-  }
 
-  async function applyUpdates() {
-    if (!data || !scribeSuggestions || !supabase) return;
 
-    const { data: sessionData } = await supabase.auth.getSession();
-    const token = sessionData.session?.access_token ? `Bearer ${sessionData.session.access_token}` : null;
-    const headers: Record<string, string> = token ? { Authorization: token } : {};
-    const result = await fetch("/api/patient", {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json", ...headers },
-      body: JSON.stringify({
-        patientId: data.patient.id,
-        addConditions: scribeSuggestions.newConditions ?? [],
-        addAllergies: scribeSuggestions.newAllergies ?? [],
-        addMedications: scribeSuggestions.newMedications ?? [],
-        removeMedications: scribeSuggestions.removedMedications ?? []
-      })
-    });
 
-    if (result.ok) {
-      setScribeSuggestions(null);
-      await loadCurrentCase();
-    }
-  }
 
   function addPrescription() {
     const value = prescriptionDraft.trim();
