@@ -707,65 +707,7 @@ function DoctorCaseContent() {
             </div>
           </Card>
 
-          <Card title="Notes Update Helper" icon={Activity} subtitle="Paste visit notes to find record updates">
-            <div className="mt-3 space-y-4">
-              <div className="rounded-xl border border-slate-100 bg-slate-50 p-3">
-                <p className="text-sm font-extrabold text-slate-900">What this does</p>
-                <p className="mt-1 text-xs font-medium leading-relaxed text-slate-600">
-                  Paste the doctor's notes here after the visit. The helper looks for new conditions, allergies, medications, or stopped medications, then lets you review them before saving.
-                </p>
-              </div>
-              <textarea 
-                className="min-h-32 w-full rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm font-medium text-slate-900 outline-none transition-all placeholder:text-slate-400 focus:border-primary/40 focus:ring-4 focus:ring-primary/5"
-                placeholder="Paste visit notes here, for example: started budesonide inhaler, stopped ibuprofen, penicillin allergy confirmed..."
-                value={scribeNotes}
-                onChange={(e) => setScribeNotes(e.target.value)}
-              />
-              
-              <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-                <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest max-w-sm">
-                   You stay in control: nothing is saved until you review and commit the proposed updates.
-                </p>
-                <button 
-                  onClick={runScribe}
-                  disabled={loadingScribe || !scribeNotes}
-                  className="btn-secondary !bg-primary !text-white !border-none !px-8"
-                >
-                  <Sparkles size={16} />
-                  {loadingScribe ? "Checking..." : "Find Updates"}
-                </button>
-              </div>
 
-              {scribeSuggestions && (
-                <div className="rounded-xl border border-primary/20 bg-primary/5 p-4 animate-in fade-in slide-in-from-top-4 duration-500">
-                  <h4 className="mb-4 flex items-center gap-2 text-sm font-extrabold text-slate-900">
-                     <Brain size={18} className="text-primary" />
-                     Suggested Record Updates
-                  </h4>
-                  <div className="mb-5 grid grid-cols-1 gap-5 md:grid-cols-2">
-                    <div>
-                      <h5 className="text-[10px] font-black text-slate-400 uppercase tracking-wider mb-3">Additions</h5>
-                      <div className="flex flex-wrap gap-2">
-                        {scribeSuggestions.newConditions?.map((c: string) => <Badge key={c} variant="warning">+ {c}</Badge>)}
-                        {scribeSuggestions.newMedications?.map((m: string) => <Badge key={m} variant="info">+ {m}</Badge>)}
-                      </div>
-                    </div>
-                    <div>
-                      <h5 className="text-[10px] font-black text-slate-400 uppercase tracking-wider mb-3">Removals</h5>
-                      <div className="flex flex-wrap gap-2">
-                        {scribeSuggestions.removedMedications?.map((m: string) => <Badge key={m} variant="danger">- {m}</Badge>)}
-                      </div>
-                    </div>
-                  </div>
-                  <div className="flex justify-end">
-                    <button onClick={applyUpdates} className="btn-primary !px-10">
-                      Save Suggested Updates
-                    </button>
-                  </div>
-                </div>
-              )}
-            </div>
-          </Card>
         <Card title="Finish Consultation" icon={CheckCircle2} subtitle="Save the completed review to the patient history">
           <div className="mt-3 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
             <p className="text-xs font-medium leading-relaxed text-slate-500">
